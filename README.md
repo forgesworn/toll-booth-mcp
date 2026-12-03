@@ -4,6 +4,8 @@
 
 *Admin MCP server for monitoring [toll-booth](https://github.com/forgesworn/toll-booth) deployments. Read-only analytics with interactive widgets for a Lightning payment gateway.*
 
+**Needs:** Node.js 20+, an MCP client and read access to a toll-booth SQLite database file. No network on the default stdio transport, no money, no account.
+
 ## What it does
 
 Attaches to a toll-booth SQLite database in read-only mode and exposes
