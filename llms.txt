@@ -5,6 +5,8 @@
 > exposes payment, service and revenue analytics as MCP tools, so an AI
 > assistant or MCP client can answer questions about a deployment directly.
 
+Needs: Node.js 20+, an MCP client and read access to a toll-booth SQLite database file. No network on the default stdio transport, no money, no account.
+
 For operators of a [toll-booth](https://github.com/forgesworn/toll-booth)
 Lightning payment gateway who want live visibility from an MCP client
 (Claude Desktop, Cursor, Zed, etc.) without writing SQL. The server opens
